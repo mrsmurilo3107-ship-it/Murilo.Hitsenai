@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lumina Solar - Transforme a luz do sol em economia para sua casa ou empresa. Simule sua economia com nossa calculadora inteligente de energia solar.">
+    <meta name="author" content="Lumina Solar">
+    <title>Lumina Solar | Energia Limpa, Economia Real</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i data-lucide="sun" class="logo-icon animate-spin-slow"></i>
+                <span class="logo-text">Lumina<span>Solar</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Início</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#calculadora" class="nav-link">Calculadora</a></li>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#calculadora" class="btn btn-primary btn-nav">Simular Economia</a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu">
+                    <i data-lucide="menu" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge">
+                        <i data-lucide="sparkles"></i>
+                        <span>O Futuro da Energia Chegou</span>
+                    </div>
+                    <h1>Reduza sua conta de luz em até <span>95%</span></h1>
+                    <p>Produza sua própria energia limpa com tecnologia solar de ponta. Economia imediata, valorização do seu imóvel e compromisso com o planeta.</p>
+                    <div class="hero-buttons">
+                        <a href="#calculadora" class="btn btn-primary btn-lg">
+                            <i data-lucide="calculator"></i>
+                            <span>Calcular Economia</span>
+                        </a>
+                        <a href="#sobre" class="btn btn-secondary btn-lg">Conhecer a Lumina</a>
+                    </div>
+                    <div class="hero-features">
+                        <div class="hero-feat-item">
+                            <i data-lucide="check-circle" class="feat-icon"></i>
+                            <span>Sem taxas escondidas</span>
+                        </div>
+                        <div class="hero-feat-item">
+                            <i data-lucide="check-circle" class="feat-icon"></i>
+                            <span>Garantia de 25 anos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-card-wrapper">
+                        <!-- Glassmorphism interactive mockup or visual container -->
+                        <div class="main-visual-card">
+                            <div class="visual-header">
+                                <div class="dot-group">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <span class="visual-title">Sistema em Tempo Real</span>
+                            </div>
+                            <div class="visual-body">
+                                <div class="generation-circle">
+                                    <div class="circle-glow"></div>
+                                    <div class="circle-inner">
+                                        <span class="number" id="generation-value">5.8</span>
+                                        <span class="unit">kW/h</span>
+                                        <span class="label">Geração Atual</span>
+                                    </div>
+                                </div>
+                                <div class="visual-stats-grid">
+                                    <div class="visual-stat-box">
+                                        <span class="stat-label">Eficiência</span>
+                                        <span class="stat-value">98.4%</span>
+                                    </div>
+                                    <div class="visual-stat-box">
+                                        <span class="stat-label">Economia Hoje</span>
+                                        <span class="stat-value">R$ 42,50</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Floating Micro-Cards for Depth -->
+                        <div class="floating-card fc-1">
+                            <div class="fc-icon-box yellow">
+                                <i data-lucide="sun"></i>
+                            </div>
+                            <div>
+                                <p class="fc-title">Geração Mensal</p>
+                                <p class="fc-value">+640 kWh</p>
+                            </div>
+                        </div>
+                        
+                        <div class="floating-card fc-2">
+                            <div class="fc-icon-box green">
+                                <i data-lucide="leaf"></i>
+                            </div>
+                            <div>
+                                <p class="fc-title">Carbono Evitado</p>
+                                <p class="fc-value">12.4 Ton</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3 class="stat-num" data-target="1500">+1.500</h3>
+                        <p class="stat-desc">Projetos Instalados</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-num" data-target="25">25 Anos</h3>
+                        <p class="stat-desc">Garantia de Performance</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-num" data-target="95">Até 95%</h3>
+                        <p class="stat-desc">De Economia Mensal</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-num" data-target="18">+18 MW</h3>
+                        <p class="stat-desc">De Potência Instalada</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="sobre" class="about-section">
+            <div class="container about-container">
+                <div class="about-image">
+                    <div class="img-frame">
+                        <img src="images/solar-house.jpg" alt="Casa moderna com placas solares instaladas pela Lumina Solar" class="about-img-main" id="about-image-element">
+                        <div class="img-badge">
+                            <i data-lucide="award"></i>
+                            <div>
+                                <h4>Líder em Qualidade</h4>
+                                <p>Certificação Ouro Selo Verde</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <div class="section-title">
+                        <span class="sub-title">Quem Somos</span>
+                        <h2>Energia solar inteligente feita para durar gerações</h2>
+                    </div>
+                    <p class="lead-text">Na Lumina Solar, não vendemos apenas placas solares; entregamos independência energética, previsibilidade financeira e sustentabilidade real.</p>
+                    <p>Fundada com o propósito de acelerar a transição energética do Brasil, nossa equipe de engenheiros e técnicos altamente qualificados cuida de todo o processo: desde o estudo de viabilidade, homologação junto à concessionária, até a instalação rápida e manutenção inteligente pós-venda.</p>
+                    
+                    <div class="values-list">
+                        <div class="value-item">
+                            <div class="val-icon-box">
+                                <i data-lucide="shield-check"></i>
+                            </div>
+                            <div class="val-text">
+                                <h3>Segurança de Ponta a Ponta</h3>
+                                <p>Equipamentos certificados globalmente e seguro total de instalação incluso.</p>
+                            </div>
+                        </div>
+                        <div class="value-item">
+                            <div class="val-icon-box">
+                                <i data-lucide="cpu"></i>
+                            </div>
+                            <div class="val-text">
+                                <h3>Tecnologia Avançada</h3>
+                                <p>Painéis monocristalinos de alta eficiência com microinversores inteligentes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Savings Calculator Section -->
+        <section id="calculadora" class="calculator-section">
+            <div class="container">
+                <div class="section-title text-center max-w-600">
+                    <span class="sub-title">Calculadora Inteligente</span>
+                    <h2>Simule sua economia com energia solar em segundos</h2>
+                    <p>Arraste o controle deslizante abaixo correspondente ao valor médio da sua conta de luz atual e veja o poder do sol.</p>
+                </div>
+                
+                <div class="calc-wrapper">
+                    <div class="calc-input-panel">
+                        <div class="bill-slider-container">
+                            <div class="bill-header">
+                                <span>Sua Conta de Luz Atual</span>
+                                <span class="bill-value-display">R$ <span id="bill-amount">450</span></span>
+                            </div>
+                            <input type="range" min="150" max="5000" step="50" value="450" class="bill-slider" id="bill-range">
+                            <div class="slider-labels">
+                                <span>R$ 150</span>
+                                <span>R$ 2.500</span>
+                                <span>R$ 5.000</span>
+                            </div>
+                        </div>
+
+                        <div class="property-type-container">
+                            <span>Tipo de Propriedade</span>
+                            <div class="radio-group">
+                                <label class="radio-label active">
+                                    <input type="radio" name="property-type" value="residencial" checked>
+                                    <i data-lucide="home"></i>
+                                    <span>Residencial</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="property-type" value="comercial">
+                                    <i data-lucide="briefcase"></i>
+                                    <span>Comercial</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="calc-cta-box">
+                            <p>Esta simulação usa médias de tarifas locais e insolação padrão. Quer uma análise de engenharia gratuita?</p>
+                            <a href="#contato" class="btn btn-primary btn-block">Solicitar Estudo Personalizado</a>
+                        </div>
+                    </div>
+
+                    <div class="calc-output-panel">
+                        <div class="results-grid">
+                            <div class="result-card main-result">
+                                <span class="card-label">Nova Conta de Luz Estimada</span>
+                                <div class="card-value-group">
+                                    <span class="value-currency">R$</span>
+                                    <span class="value-number highlight" id="new-bill">85</span>
+                                    <span class="value-period">/mês</span>
+                                </div>
+                                <span class="card-subtext green-text">Economia de <span id="percent-saved">81</span>%</span>
+                            </div>
+
+                            <div class="result-card">
+                                <div class="card-icon-box">
+                                    <i data-lucide="trending-up"></i>
+                                </div>
+                                <div>
+                                    <span class="card-label">Economia em 1 Ano</span>
+                                    <p class="card-value" id="savings-1year">R$ 4.380</p>
+                                </div>
+                            </div>
+
+                            <div class="result-card">
+                                <div class="card-icon-box">
+                                    <i data-lucide="coins"></i>
+                                </div>
+                                <div>
+                                    <span class="card-label">Economia em 25 Anos</span>
+                                    <p class="card-value green-highlight" id="savings-25years">R$ 109.500</p>
+                                </div>
+                            </div>
+
+                            <div class="result-card">
+                                <div class="card-icon-box">
+                                    <i data-lucide="layers"></i>
+                                </div>
+                                <div>
+                                    <span class="card-label">Painéis Recomendados</span>
+                                    <p class="card-value" id="panels-qty">6 Placas</p>
+                                </div>
+                            </div>
+
+                            <div class="result-card">
+                                <div class="card-icon-box">
+                                    <i data-lucide="clock"></i>
+                                </div>
+                                <div>
+                                    <span class="card-label">Retorno do Investimento</span>
+                                    <p class="card-value" id="payback-period">3.5 Anos</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Environmental benefits block -->
+                        <div class="env-benefits-box">
+                            <h4>Seu Impacto Ambiental Estimado:</h4>
+                            <div class="env-stats-row">
+                                <div class="env-stat">
+                                    <i data-lucide="trees" class="env-icon green"></i>
+                                    <div>
+                                        <span class="env-val" id="trees-planted">18</span>
+                                        <span class="env-lbl">Árvores plantadas / ano</span>
+                                    </div>
+                                </div>
+                                <div class="env-stat">
+                                    <i data-lucide="cloud-lightning" class="env-icon yellow"></i>
+                                    <div>
+                                        <span class="env-val" id="co2-avoided">1.2t</span>
+                                        <span class="env-lbl">CO2 reduzido / ano</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="servicos" class="services-section">
+            <div class="container">
+                <div class="section-title text-center max-w-600">
+                    <span class="sub-title">Nossas Soluções</span>
+                    <h2>Desenvolvemos projetos sob medida para suas necessidades</h2>
+                    <p>Da consultoria inicial ao suporte operacional pós-venda, garantimos uma transição tranquila para a energia limpa.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <i data-lucide="home"></i>
+                        </div>
+                        <h3>Energia Solar Residencial</h3>
+                        <p>Proteja sua família contra os aumentos frequentes da conta de luz. Valorize sua casa e ganhe autonomia total de energia.</p>
+                        <ul class="service-features">
+                            <li><i data-lucide="check"></i> Instalação rápida (2-3 dias)</li>
+                            <li><i data-lucide="check"></i> Design que integra com a telha</li>
+                            <li><i data-lucide="check"></i> Monitoramento por aplicativo</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper blue">
+                            <i data-lucide="building-2"></i>
+                        </div>
+                        <h3>Comercial & Industrial</h3>
+                        <p>Reduza drasticamente o custo operacional da sua empresa. Melhore sua margem de lucro e reforce o perfil ESG da sua marca.</p>
+                        <ul class="service-features">
+                            <li><i data-lucide="check"></i> Payback acelerado</li>
+                            <li><i data-lucide="check"></i> Linhas de financiamento especiais</li>
+                            <li><i data-lucide="check"></i> Engenharia de alta potência</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper green">
+                            <i data-lucide="wrench"></i>
+                        </div>
+                        <h3>Operação & Manutenção</h3>
+                        <p>Manter o sistema limpo e em perfeito funcionamento garante a geração máxima contratada. Equipes prontas para cuidar do seu patrimônio.</p>
+                        <ul class="service-features">
+                            <li><i data-lucide="check"></i> Monitoramento ativo 24h</li>
+                            <li><i data-lucide="check"></i> Limpeza profissional periódica</li>
+                            <li><i data-lucide="check"></i> Análise térmica por drone</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="depoimentos" class="testimonials-section">
+            <div class="container">
+                <div class="section-title text-center max-w-600">
+                    <span class="sub-title">Depoimentos</span>
+                    <h2>O que dizem os clientes que já usam a Lumina Solar</h2>
+                </div>
+
+                <div class="testimonial-slider-wrapper">
+                    <div class="testimonial-container" id="testimonial-container">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-card active">
+                            <div class="quote-icon-box">
+                                <i data-lucide="quote"></i>
+                            </div>
+                            <p class="testimonial-text">"Instalei há 8 meses e a economia foi imediata. Minha conta caiu de R$ 780 para a taxa mínima de R$ 68. O atendimento da Lumina foi impecável do início ao fim!"</p>
+                            <div class="client-info">
+                                <div class="client-details">
+                                    <h4 class="client-name">Ricardo Santos</h4>
+                                    <p class="client-role">Residência, Campinas - SP</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 (hidden at start, toggled by JS) -->
+                        <div class="testimonial-card">
+                            <div class="quote-icon-box">
+                                <i data-lucide="quote"></i>
+                            </div>
+                            <p class="testimonial-text">"Colocamos placas em nosso galpão industrial. Com a economia gerada, conseguimos financiar a expansão do maquinário em menos de 1 ano. Projeto extremamente rentável!"</p>
+                            <div class="client-info">
+                                <div class="client-details">
+                                    <h4 class="client-name">Mariana Costa</h4>
+                                    <p class="client-role">Diretora da Plastibras, Sorocaba - SP</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="testimonial-card">
+                            <div class="quote-icon-box">
+                                <i data-lucide="quote"></i>
+                            </div>
+                            <p class="testimonial-text">"O que mais me impressionou foi o pós-venda. Tivemos uma chuva forte de granizo e a equipe veio no dia seguinte vistoriar e garantir que tudo estava gerando perfeitamente."</p>
+                            <div class="client-info">
+                                <div class="client-details">
+                                    <h4 class="client-name">Carlos Eduardo</h4>
+                                    <p class="client-role">Sítio Solar, Jundiaí - SP</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slider-controls">
+                        <button class="slider-btn prev-btn" id="prev-testimonial" aria-label="Depoimento anterior">
+                            <i data-lucide="chevron-left"></i>
+                        </button>
+                        <div class="slider-dots" id="slider-dots">
+                            <span class="dot-indicator active" data-index="0"></span>
+                            <span class="dot-indicator" data-index="1"></span>
+                            <span class="dot-indicator" data-index="2"></span>
+                        </div>
+                        <button class="slider-btn next-btn" id="next-testimonial" aria-label="Próximo depoimento">
+                            <i data-lucide="chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contato" class="contact-section">
+            <div class="container contact-container">
+                <div class="contact-info-panel">
+                    <div class="section-title">
+                        <span class="sub-title">Contato</span>
+                        <h2>Fale com um especialista hoje mesmo</h2>
+                    </div>
+                    <p class="contact-desc">Tire suas dúvidas ou agende um estudo de viabilidade gratuito. Analisamos sua conta de energia e desenhamos a solução perfeita.</p>
+                    
+                    <div class="contact-details-list">
+                        <div class="contact-detail-item">
+                            <div class="cd-icon-box">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div>
+                                <h4>Telefone / WhatsApp</h4>
+                                <p>+55 (19) 3456-7890</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="cd-icon-box">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div>
+                                <h4>E-mail</h4>
+                                <p>contato@luminasolar.com.br</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="cd-icon-box">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div>
+                                <h4>Endereço</h4>
+                                <p>Av. da Tecnologia, 1000 - Techno Park, Campinas - SP</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-panel">
+                    <form class="contact-form" id="lead-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Seu Nome *</label>
+                                <input type="text" id="name" required placeholder="Ex: João Silva">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-mail *</label>
+                                <input type="email" id="email" required placeholder="Ex: joao@email.com">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Telefone / WhatsApp *</label>
+                                <input type="tel" id="phone" required placeholder="Ex: (19) 99876-5432">
+                            </div>
+                            <div class="form-group">
+                                <label for="avg-bill">Valor da Última Conta *</label>
+                                <select id="avg-bill" required>
+                                    <option value="" disabled selected>Selecione uma faixa de valor</option>
+                                    <option value="150-300">R$ 150 a R$ 300</option>
+                                    <option value="300-600">R$ 300 a R$ 600</option>
+                                    <option value="600-1200">R$ 600 a R$ 1.200</option>
+                                    <option value="1200-2500">R$ 1.200 a R$ 2.500</option>
+                                    <option value="2500+">Acima de R$ 2.500</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensagem ou dúvidas (Opcional)</label>
+                            <textarea id="message" rows="4" placeholder="Como podemos ajudar você? Ex: Desejo receber o orçamento por WhatsApp."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block btn-lg" id="submit-btn">
+                            <i data-lucide="send"></i>
+                            <span>Solicitar Estudo Gratuito</span>
+                        </button>
+                        <div class="form-alert success-alert" id="form-success" style="display: none;">
+                            <i data-lucide="check-circle-2"></i>
+                            <span>Obrigado! Sua solicitação foi recebida. Um especialista entrará em contato em breve.</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i data-lucide="sun" class="logo-icon animate-spin-slow"></i>
+                    <span class="logo-text">Lumina<span>Solar</span></span>
+                </a>
+                <p class="footer-desc">Oferecendo soluções inteligentes de energia solar fotovoltaica para economizar dinheiro e ajudar a preservar nosso planeta.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#calculadora">Calculadora</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#depoimentos">Depoimentos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <p>Receba novidades e dicas sobre economia de energia diretamente no seu e-mail.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Seu melhor e-mail" required aria-label="Endereço de e-mail">
+                    <button type="submit" aria-label="Inscrever-se"><i data-lucide="arrow-right"></i></button>
+                </form>
+                <div class="newsletter-success" id="newsletter-success" style="display: none;">
+                    Inscrição realizada com sucesso!
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Lumina Solar LTDA. Todos os direitos reservados.</p>
+                <p>CNPJ: 12.345.678/0001-90 | Desenvolvido com ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script file -->
+    <script src="script.js"></script>
+</body>
+</html>
